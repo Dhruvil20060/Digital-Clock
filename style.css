@@ -1,0 +1,26 @@
+body{
+    background-color: #1F1C19;
+    color: green;
+    text-shadow: 1px 1px 1px gold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    font-size: larger;
+}
+
+#clock {
+        font-size: 40px;
+        background-color: whitesmoke;
+        color: darkcyan;
+        padding: 20px 50px;
+        margin-top: 10px;
+        border-radius: 10px;
+        text-align: center;
+      }
+
+.center {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
